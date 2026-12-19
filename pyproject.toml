@@ -17,8 +17,8 @@ tap-todoist = "tap_todoist.tap:TapTodoist.cli"
 
 [dependency-groups]
 dev = [
-    "mypy>=2.1.0",
-    "ty>=0.0.55",
+    "mypy>=2.5",
+    "ty>=1.5",
 ]
 
 [tool.pyproject-fmt]

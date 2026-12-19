@@ -241,7 +241,7 @@ class TapTodoist(Tap):
             for entry in self.catalog_dict["streams"]
         ]
 
-    @override  # type: ignore[misc]
+    @override  # mypy: ignore[misc]
     def sync_all(self) -> None:  # ty: ignore[override-of-final-method]
         """Sync all streams."""
         self.client.discover()
